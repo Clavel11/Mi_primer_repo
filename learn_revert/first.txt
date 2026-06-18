@@ -1,1 +1,2 @@
 Aprendiendo el comando revert.
+Punto 8 del ejercicio 1.
